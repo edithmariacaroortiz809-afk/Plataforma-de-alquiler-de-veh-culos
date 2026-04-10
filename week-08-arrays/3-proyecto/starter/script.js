@@ -2,7 +2,7 @@
 // INVENTARIO - PLATAFORMA DE ALQUILER DE VEHICULOS
 // ============================================
 
-// 1️⃣ Estructura de datos
+//  Estructura de datos
 const vehicles = [
   { id: 1, name: "Toyota Corolla", category: "sedan", price: 120000, available: true },
   { id: 2, name: "Mazda CX5", category: "suv", price: 180000, available: true },
@@ -15,7 +15,7 @@ console.log("=== INVENTARIO INICIAL ===");
 console.log(vehicles);
 
 // --------------------------------------------
-// 2️⃣ Métodos de mutación
+// Métodos de mutación
 // --------------------------------------------
 
 // push → agregar nuevo vehículo
@@ -52,7 +52,7 @@ console.log("\n=== INVENTARIO DESPUÉS DE MUTACIONES ===");
 console.log(vehicles);
 
 // --------------------------------------------
-// 3️⃣ Métodos de búsqueda
+//  Métodos de búsqueda
 // --------------------------------------------
 
 // find
@@ -68,7 +68,7 @@ console.log("\nVehículos disponibles:");
 console.log(availableVehicles);
 
 // --------------------------------------------
-// 4️⃣ Métodos de iteración
+// Métodos de iteración
 // --------------------------------------------
 
 console.log("\n=== LISTA DE VEHÍCULOS ===");
@@ -84,7 +84,7 @@ console.log("\nNombres de vehículos:");
 console.log(vehicleNames);
 
 // --------------------------------------------
-// 5️⃣ Operador spread
+//  Operador spread
 // --------------------------------------------
 
 const vehiclesCopy = [...vehicles];
@@ -93,7 +93,7 @@ console.log("\nCopia del inventario usando spread:");
 console.log(vehiclesCopy);
 
 // --------------------------------------------
-// 6️⃣ Reporte final
+//  Reporte final
 // --------------------------------------------
 
 console.log("\n=== INVENTARIO FINAL ===");
